@@ -47,4 +47,4 @@ First watch these YouTube videos:
 - [Dependency Injection in Typescript](https://www.youtube.com/watch?v=PB3pbXsdLdc&list=PLkyPUqu7ThxYMATLWT2R5iLOj7jCOtHBH) (16:04)
 
 Then read the following article:
-- [How to inversify() in Eclipse Theia](https://eclipsesource.com/blogs/2018/11/28/how-to-inversify-in-eclipse-theia/)
+- [How to inversify() in Eclipse Theia](https://eclipsesource.com/blogs/2018/11/28/how-to-inversify-in-eclipse-theia/) (10min read)
