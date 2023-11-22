@@ -1,8 +1,9 @@
 This wiki page contains Theia developer onboarding training.
 
 This programme assumes the reader is familiar with the following:
-- javascript programming (level: basic/competent)
-- object-orientated programming principles (level: basic/competent)
+- [javascript](https://developer.microsoft.com/en-gb/javascript/) programming (level: basic/competent)
+- [node.js](https://nodejs.org/en/learn) javascript environment (level: basic/competent)
+- [object-orientated](https://en.wikipedia.org/wiki/Object-oriented_programming) programming principles (level: basic/competent)
 
 # Introduction
 
@@ -22,17 +23,28 @@ The [experiment/smalcolm/react-getting-started](https://github.com/metadatadrive
 
 To follow-along and develop your own code takes approx 3 hours.
 
+Useful reference documentation:
 - [Getting Started](https://react.dev/learn) official React docs
 - List of [Absolutely Awesome React Components](https://github.com/brillout/awesome-react-components)
 
 # Introduction to Typescript
 
+The [experiment/smalcolm/monorepo](https://github.com/metadatadriven/typescript-101/tree/experiment/smalcolm/monorepo) branch contains code and documentation in the README that follows along with the [How to build your first Typescript project](https://www.youtube.com/watch?v=jBmrduvKl5w) video (30min)
+
+Another useful video is [React Typescript Tutorial for Beginners](https://www.youtube.com/watch?v=xTVQZ46wc28) although it uses the [vite](https://vitejs.dev/) bundler not [yarn](https://yarnpkg.com/) which we will need.
+
+Theia is setup as a monorepo using yarn ad lerna. If this is not familiar then read [this blog post](https://www.honeybadger.io/blog/monorepo-yarn-workspace-lerna/) which was used in the [experiment/smalcolm/monorepo](https://github.com/metadatadriven/typescript-101/tree/experiment/smalcolm/monorepo) branch.
+
+References:
+- [The (official) Typescript handbook](https://www.typescriptlang.org/docs/handbook/intro.html)
+- [Yarn package manager](https://yarnpkg.com/)
+- [Lerna monorepo tool](https://lerna.js.org/)
+
 # Dependency injection using InjectifyJS
 
-
-
-YouTube videos:
+First watch these YouTube videos:
 - [Dependency Inversion Principle Explained](https://www.youtube.com/watch?v=9oHY5TllWaU) (12:59)
 - [Dependency Injection in Typescript](https://www.youtube.com/watch?v=PB3pbXsdLdc&list=PLkyPUqu7ThxYMATLWT2R5iLOj7jCOtHBH) (16:04)
 
-[How to inversify() in Eclipse Theia](https://eclipsesource.com/blogs/2018/11/28/how-to-inversify-in-eclipse-theia/)
+Then read the following article:
+- [How to inversify() in Eclipse Theia](https://eclipsesource.com/blogs/2018/11/28/how-to-inversify-in-eclipse-theia/)
